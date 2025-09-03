@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Teachers' Day</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #dfe9f3, #ffffff);
+      font-family: 'Nunito', sans-serif;
+      overflow: hidden;
+      color: #333;
+      text-align: center;
+    }h1 {
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  margin: 20px;
+  font-weight: 800;
+  color: #2c3e50;
+}
+
+.scroller {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  padding: 12px 0;
+  margin-bottom: 20px;
+}
+
+.scroll-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 18s linear infinite;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+  font-weight: 600;
+  color: #34495e;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+.tagline {
+  font-size: clamp(1rem, 3.5vw, 1.3rem);
+  font-weight: 600;
+  color: #555;
+  max-width: 90%;
+  line-height: 1.5;
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  top: 0;
+  width: 8px;
+  height: 8px;
+  background-color: #fff;
+  opacity: 0.8;
+  animation: fall linear infinite;
+  z-index: 9999;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+  </style>
+</head>
+<body>
+  <h1>🌸 Happy Teachers' Day 🌸</h1>  <div class="scroller">
+    <div class="scroll-text">
+      <!-- Replace names below with your teachers' names -->
+      Sr.Reshma • Sr.Saritha • Mr.Jaganathan • Mrs.Moniza • Mrs.Saranya • Mrs.Christi • Mrs.Jeya • Mrs.Karthika • Mrs.Papitha • Mrs.Sumathi • Mrs.Ceciliya • Mrs.Evelin • Mrs.Jhansi Rani • Mrs.Nephy • Mrs.Anitha • Ms.Aarthi • Mrs.Mohana • Mrs.Sharmila • Mrs.Sheeja Rani
+    </div>
+  </div>  <div class="tagline">
+    Teachers shape minds and build the future. We thank you today and always.
+  </div>  <script>
+    // Confetti generator
+    function createConfetti() {
+      const confetti = document.createElement('div');
+      confetti.classList.add('confetti');
+      confetti.style.left = Math.random() * 100 + 'vw';
+      confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 70%)`;
+      confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.body.appendChild(confetti);
+
+      setTimeout(() => confetti.remove(), 5000);
+    }
+
+    setInterval(createConfetti, 250);
+  </script></body>
+</html>
